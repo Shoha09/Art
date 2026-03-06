@@ -1,0 +1,8 @@
+        // RGB INFORMATION
+//        g2.setFont(new Font("IMPACT", Font.PLAIN, 30));
+//        g2.setColor(Color.RED);
+//        g2.drawString("R: " + rgb.get(0), 10, 30);
+//        g2.setColor(Color.GREEN);
+//        g2.drawString("G: " + rgb.get(1), 10, 60);
+//        g2.setColor(Color.BLUE);
+//        g2.drawString("B: " + rgb.get(2), 10, 90);
